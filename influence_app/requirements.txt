@@ -1,0 +1,8 @@
+streamlit
+networkx
+pyvis
+plotly
+matplotlib
+numpy
+pandas
+
